@@ -12,7 +12,7 @@ body {
 }
 
 header {
-    height: 50%;
+    height: 40%;
     width: 100%;
 
     background-color: rgb(28, 148, 48);
@@ -64,9 +64,11 @@ main {
     height: 40%;
     width: 100%;
 
+    padding: 10px;
+
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
     gap: 10px;
 }
 
@@ -77,11 +79,16 @@ main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 5px;
 }
 
 img {
     height: 30dvh;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+#container-2 {
+    padding: 5px;
 }
 
 @media (max-width: 600px) {
